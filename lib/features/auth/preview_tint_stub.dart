@@ -1,0 +1,1 @@
+void setNaturalPreviewTint(bool enabled) {}
